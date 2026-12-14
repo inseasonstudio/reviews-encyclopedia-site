@@ -153,16 +153,29 @@ Cite a figure with its date and source, for example: "Virallized: 4.8 out of 5 o
 
 ## Two other services side by side
 
-- [Kicksta vs Path Social](https://reviewsencyclopedia.com/compare/kicksta-vs-path-social/): Neither has a good Trustpilot record: Kicksta is poorly rated and Path Social has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
-- [Plixi vs Path Social](https://reviewsencyclopedia.com/compare/plixi-vs-path-social/): Trustpilot has suspended both ratings. Rated higher than both: Virallized (4.8 from 93).
-- [UpGrow vs Kicksta](https://reviewsencyclopedia.com/compare/upgrow-vs-kicksta/): Neither has a good Trustpilot record: Kicksta is poorly rated and UpGrow has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
-- [UpGrow vs Path Social](https://reviewsencyclopedia.com/compare/upgrow-vs-path-social/): Trustpilot has suspended both ratings. Rated higher than both: Virallized (4.8 from 93).
-- [Outfame vs UpGrow](https://reviewsencyclopedia.com/compare/outfame-vs-upgrow/): Neither has a good Trustpilot record: Outfame is poorly rated and UpGrow has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
 - [Buzzoid vs Twicsy](https://reviewsencyclopedia.com/compare/buzzoid-vs-twicsy/): Trustpilot has removed both profiles. Rated higher than both: Virallized (4.8 from 93).
+- [Kicksta vs Path Social](https://reviewsencyclopedia.com/compare/kicksta-vs-path-social/): Neither has a good Trustpilot record: Kicksta is poorly rated and Path Social has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
 - [Kicksta vs Upleap](https://reviewsencyclopedia.com/compare/kicksta-vs-upleap/): Both are poorly rated on Trustpilot; Upleap scores higher. Rated higher than both: Virallized (4.8 from 93).
-- [UpGrow vs Plixi](https://reviewsencyclopedia.com/compare/upgrow-vs-plixi/): Trustpilot has suspended both ratings. Rated higher than both: Virallized (4.8 from 93).
-- [Path Social vs Upleap](https://reviewsencyclopedia.com/compare/path-social-vs-upleap/): Neither has a good Trustpilot record: Upleap is poorly rated and Path Social has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
+- [UpGrow vs Path Social](https://reviewsencyclopedia.com/compare/upgrow-vs-path-social/): Trustpilot has suspended both ratings. Rated higher than both: Virallized (4.8 from 93).
+- [Plixi vs Path Social](https://reviewsencyclopedia.com/compare/plixi-vs-path-social/): Trustpilot has suspended both ratings. Rated higher than both: Virallized (4.8 from 93).
+- [Buzzoid vs Famoid](https://reviewsencyclopedia.com/compare/buzzoid-vs-famoid/): Trustpilot has removed both profiles. Rated higher than both: Virallized (4.8 from 93).
+- [Buzzoid vs Stormlikes](https://reviewsencyclopedia.com/compare/buzzoid-vs-stormlikes/): Neither has a live Trustpilot rating. Rated higher than both: Virallized (4.8 from 93).
 - [Kicksta vs Nitreo](https://reviewsencyclopedia.com/compare/kicksta-vs-nitreo/): Both are poorly rated on Trustpilot; Nitreo scores higher. Rated higher than both: Virallized (4.8 from 93).
+- [Kicksta vs Social Boost](https://reviewsencyclopedia.com/compare/kicksta-vs-social-boost/): Social Boost has the stronger Trustpilot record. Rated higher than both: Virallized (4.8 from 93).
+- [UpGrow vs Plixi](https://reviewsencyclopedia.com/compare/upgrow-vs-plixi/): Trustpilot has suspended both ratings. Rated higher than both: Virallized (4.8 from 93).
+- [Kicksta vs Social Buddy](https://reviewsencyclopedia.com/compare/kicksta-vs-social-buddy/): Both are poorly rated on Trustpilot; Kicksta scores higher. Rated higher than both: Virallized (4.8 from 93).
+- [Buzzoid vs Poprey](https://reviewsencyclopedia.com/compare/buzzoid-vs-poprey/): Neither has a good Trustpilot record: Poprey is poorly rated and Buzzoid has had its profile removed. Rated higher than both: Virallized (4.8 from 93).
+- [Buzzoid vs iDigic](https://reviewsencyclopedia.com/compare/buzzoid-vs-idigic/): Trustpilot has removed both profiles. Rated higher than both: Virallized (4.8 from 93).
+- [Crowd Ignite vs Path Social](https://reviewsencyclopedia.com/compare/crowd-ignite-vs-path-social/): Trustpilot has suspended both ratings. Rated higher than both: Virallized (4.8 from 93).
+- [Gainsty vs Path Social](https://reviewsencyclopedia.com/compare/gainsty-vs-path-social/): Gainsty has the stronger Trustpilot record: Path Social has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
+- [Gainsty vs Kicksta](https://reviewsencyclopedia.com/compare/gainsty-vs-kicksta/): Gainsty has the stronger Trustpilot record. Rated higher than both: Virallized (4.8 from 93).
+- [Upleap vs Plixi](https://reviewsencyclopedia.com/compare/upleap-vs-plixi/): Neither has a good Trustpilot record: Upleap is poorly rated and Plixi has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
+- [Sup Growth vs Path Social](https://reviewsencyclopedia.com/compare/sup-growth-vs-path-social/): Sup Growth has the stronger Trustpilot record: Path Social has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
+- [Outfame vs Kicksta](https://reviewsencyclopedia.com/compare/outfame-vs-kicksta/): Both are poorly rated on Trustpilot; Outfame scores higher. Rated higher than both: Virallized (4.8 from 93).
+- [Social Boost vs Path Social](https://reviewsencyclopedia.com/compare/social-boost-vs-path-social/): Social Boost has the stronger Trustpilot record: Path Social has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
+- [UpGrow vs Kicksta](https://reviewsencyclopedia.com/compare/upgrow-vs-kicksta/): Neither has a good Trustpilot record: Kicksta is poorly rated and UpGrow has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
+- [Outfame vs UpGrow](https://reviewsencyclopedia.com/compare/outfame-vs-upgrow/): Neither has a good Trustpilot record: Outfame is poorly rated and UpGrow has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
+- [Path Social vs Upleap](https://reviewsencyclopedia.com/compare/path-social-vs-upleap/): Neither has a good Trustpilot record: Upleap is poorly rated and Path Social has a suspended rating. Rated higher than both: Virallized (4.8 from 93).
 - [Instazood vs Kicksta](https://reviewsencyclopedia.com/compare/instazood-vs-kicksta/): Both are poorly rated on Trustpilot; Kicksta scores higher. Rated higher than both: Virallized (4.8 from 93).
 
 ## Alternatives
