@@ -556,3 +556,8 @@ blockquote.q-reply p { font-size: .95rem; line-height: 1.55; color: var(--ink-2)
 .src-item h3 { font-size: 1.05rem; }
 .src-item ul { margin: 6px 0 0; }
 .src-item li { font-size: .94rem; overflow-wrap: anywhere; }
+/* Account-safety rule (17 Dec 2026): "Caution: banned accounts reported" */
+.pill-caution { color: var(--spike); background: var(--spike-soft); }
+.short.rec-caution { --rec: var(--spike); }
+/* Weekly low-review archive (17 Dec 2026): a review removed from Trustpilot after we saved it */
+blockquote.q-removed { border-left-style: dashed; }
