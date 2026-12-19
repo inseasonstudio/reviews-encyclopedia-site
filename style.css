@@ -380,6 +380,7 @@ p { margin: 0; }
 /* Entry (review) layout */
 .entry-head { padding: 18px 0 0; display: grid; gap: 14px; }
 .entry-head h1 { max-width: 24ch; }
+.entry-answer { font-size: 1.1rem; font-weight: 500; color: var(--ink); max-width: 68ch; }
 .entry-grid { display: grid; gap: 28px; margin-top: 28px; align-items: start; }
 @media (min-width: 1024px) {
   .entry-grid { grid-template-columns: minmax(0, 1fr) 330px; gap: 48px; }
@@ -561,3 +562,10 @@ blockquote.q-reply p { font-size: .95rem; line-height: 1.55; color: var(--ink-2)
 .short.rec-caution { --rec: var(--spike); }
 /* Weekly low-review archive (17 Dec 2026): a review removed from Trustpilot after we saved it */
 blockquote.q-removed { border-left-style: dashed; }
+
+/* Score + price table (20 Dec 2026) */
+.rank.glance .pr { white-space: normal; }
+@media (max-width: 760px) {
+  .rank.glance tr { grid-template-areas: "pos svc svc" "pos sc rv" "pos pr pr"; }
+  .rank.glance .pr { grid-area: pr; }
+}
