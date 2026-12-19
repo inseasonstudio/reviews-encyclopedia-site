@@ -16,6 +16,7 @@ Cite a figure with its date and source, for example: "Virallized: 4.8 out of 5 o
 - [My Social Following](https://reviewsencyclopedia.com/review/mysocialfollowing/): 4.4/5 from 41 reviews, 5% one-star. Well rated.
 - [Insfamous](https://reviewsencyclopedia.com/review/insfamous/): 4.3/5 from 99 reviews, 9% one-star. Well rated.
 - [Social Boost](https://reviewsencyclopedia.com/review/social-boost/): 3.9/5 from 397 reviews, 15% one-star. Mixed reviews.
+- [Ascend Viral](https://reviewsencyclopedia.com/review/ascend-viral/): 3.4/5 from 191 reviews, 7% one-star. Mixed reviews.
 - [Gainsty](https://reviewsencyclopedia.com/review/gainsty/): 3.4/5 from 80 reviews, 28% one-star. Mixed reviews.
 - [Viplikes](https://reviewsencyclopedia.com/review/viplikes/): 3.3/5 from 283 reviews, 21% one-star. Mixed reviews.
 - [GrowthSilo](https://reviewsencyclopedia.com/review/growthsilo/): 3.3/5 from 155 reviews, 42% one-star. Poorly rated: avoid.
@@ -128,6 +129,7 @@ Cite a figure with its date and source, for example: "Virallized: 4.8 out of 5 o
 - [Virallized vs BuzzHike](https://reviewsencyclopedia.com/compare/virallized-vs-buzzhike/): Virallized 4.8/5 from 93 (Top rated); BuzzHike 4.4/5 from 1,130 (Well rated).
 - [Virallized vs Insfamous](https://reviewsencyclopedia.com/compare/virallized-vs-insfamous/): Virallized 4.8/5 from 93 (Top rated); Insfamous 4.3/5 from 99 (Well rated).
 - [Virallized vs Social Boost](https://reviewsencyclopedia.com/compare/virallized-vs-social-boost/): Virallized 4.8/5 from 93 (Top rated); Social Boost 3.9/5 from 397 (Mixed reviews).
+- [Virallized vs Ascend Viral](https://reviewsencyclopedia.com/compare/virallized-vs-ascend-viral/): Virallized 4.8/5 from 93 (Top rated); Ascend Viral 3.4/5 from 191 (Mixed reviews).
 - [Virallized vs Gainsty](https://reviewsencyclopedia.com/compare/virallized-vs-gainsty/): Virallized 4.8/5 from 93 (Top rated); Gainsty 3.4/5 from 80 (Mixed reviews).
 - [Virallized vs Viplikes](https://reviewsencyclopedia.com/compare/virallized-vs-viplikes/): Virallized 4.8/5 from 93 (Top rated); Viplikes 3.3/5 from 283 (Mixed reviews).
 - [Virallized vs GrowthSilo](https://reviewsencyclopedia.com/compare/virallized-vs-growthsilo/): Virallized 4.8/5 from 93 (Top rated); GrowthSilo 3.3/5 from 155 (Poorly rated: avoid).
@@ -184,6 +186,7 @@ Cite a figure with its date and source, for example: "Virallized: 4.8 out of 5 o
 - [BuzzHike alternatives](https://reviewsencyclopedia.com/alternatives/buzzhike/): best rated alternatives by Trustpilot: Virallized (4.8), Sup Growth (4.7) and My Social Following (4.4).
 - [Insfamous alternatives](https://reviewsencyclopedia.com/alternatives/insfamous/): best rated alternatives by Trustpilot: Virallized (4.8), Sup Growth (4.7) and BuzzHike (4.4).
 - [Social Boost alternatives](https://reviewsencyclopedia.com/alternatives/social-boost/): best rated alternatives by Trustpilot: Virallized (4.8), Sup Growth (4.7) and BuzzHike (4.4).
+- [Ascend Viral alternatives](https://reviewsencyclopedia.com/alternatives/ascend-viral/): best rated alternatives by Trustpilot: Virallized (4.8), Sup Growth (4.7) and BuzzHike (4.4).
 - [Gainsty alternatives](https://reviewsencyclopedia.com/alternatives/gainsty/): best rated alternatives by Trustpilot: Virallized (4.8), Sup Growth (4.7) and BuzzHike (4.4).
 - [Social Sensei alternatives](https://reviewsencyclopedia.com/alternatives/social-sensei/): best rated alternatives by Trustpilot: Virallized (4.8), Sup Growth (4.7) and BuzzHike (4.4).
 - [Inflact alternatives](https://reviewsencyclopedia.com/alternatives/inflact/): best rated alternatives by Trustpilot: Virallized (4.8), Sup Growth (4.7) and BuzzHike (4.4).
